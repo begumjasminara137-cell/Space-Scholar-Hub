@@ -1,0 +1,6 @@
+{
+  "name": "Space Scholars Hub",
+  "description": "Learn Space Science, build real projects, and explore the universe on the elite TS Space Program student platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
